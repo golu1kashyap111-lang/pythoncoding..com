@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PYTHONCODE.ORG</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d18;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #101827;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #00ff99;
+}
+
+header h1 {
+    color: #00ff99;
+    font-size: 35px;
+}
+
+header p {
+    color: #ccc;
+    margin-top: 10px;
+}
+
+nav {
+    background: #172235;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ff99;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #080d18, #10352a);
+}
+
+.hero h2 {
+    color: #00ff99;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #00ff99;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #172235;
+    width: 260px;
+    padding: 25px;
+    border: 1px solid #00ff99;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #00ff99;
+    margin-bottom: 12px;
+}
+
+.code-box {
+    background: #050a12;
+    border: 1px solid #00ff99;
+    border-radius: 12px;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 20px;
+    text-align: left;
+}
+
+.code-box h3 {
+    color: #00ff99;
+    margin-bottom: 15px;
+}
+
+pre {
+    color: #b9ffd9;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+button {
+    background: #00ff99;
+    color: black;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: white;
+}
+
+footer {
+    background: #101827;
+    padding: 30px;
+    text-align: center;
+    border-top: 2px solid #00ff99;
+    color: #aaa;
+}
+
+footer span {
+    color: #00ff99;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h2 {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐍 PYTHONCODE.ORG</h1>
+    <p>Learn • Practice • Build</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#html">HTML Code</a>
+    <a href="#python">Python Code</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome To PYTHONCODE.ORG</h2>
+    <p>
+        Learn Programming From Zero To Advanced.
+        <br>
+        Start Your Coding Journey Today!
+    </p>
+    <button onclick="goTo('courses')">
+        Start Learning
+    </button>
+</section>
+
+<section class="section" id="about">
+    <h2>About Us</h2>
+    <p>
+        PYTHONCODE.ORG is a coding learning website.
+        <br>
+        Learn HTML, CSS, Python and C++.
+    </p>
+</section>
+
+<section class="section" id="courses">
+    <h2>Our Courses</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🐍 Python</h3>
+            <p>Learn Python Programming.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 HTML</h3>
+            <p>Learn Website Development.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 CSS</h3>
+            <p>Design Beautiful Websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ JavaScript</h3>
+            <p>Learn Web Programming.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 C++</h3>
+            <p>Learn C++ Programming.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- HTML CODE SECTION -->
+
+<section class="section" id="html">
+
+    <h2>🌐 HTML Code Library</h2>
+    <p>Learn HTML With Simple Examples</p>
+
+    <div class="code-box">
+        <h3>HTML Example 1 - Hello World</h3>
+
+        <pre id="htmlCode">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+    &lt;p&gt;Welcome to HTML.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+
+        <button onclick="copyCode('htmlCode')">
+            📋 Copy HTML Code
+        </button>
+    </div>
+
+</section>
+
+<!-- PYTHON CODE SECTION -->
+
+<section class="section" id="python">
+
+    <h2>🐍 Python Code Library</h2>
+    <p>Learn Python From Basic To Advanced</p>
+
+    <div class="code-box">
+        <h3>Python Example 1 - Hello World</h3>
+
+        <pre id="pythonCode">name = "Akash"
+
+print("Hello", name)
+print("Welcome to Python!")
+print("Happy Coding!")</pre>
+
+        <button onclick="copyCode('pythonCode')">
+            📋 Copy Python Code
+        </button>
+    </div>
+
+    <div class="code-box">
+        <h3>Python Example 2 - Calculator</h3>
+
+        <pre id="calculatorCode">a = 20
+b = 10
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)</pre>
+
+        <button onclick="copyCode('calculatorCode')">
+            📋 Copy Python Code
+        </button>
+    </div>
+
+    <div class="code-box">
+        <h3>Python Example 3 - Aesthetic Typing</h3>
+
+        <pre id="typingCode">import time
+import sys
+import random
+
+C1 = '\033[38;5;147m'
+BOLD = '\033[1m'
+RESET = '\033[0m'
+
+def aesthetic_typing(text, color):
+    for char in text:
+        sys.stdout.write(
+            f"{BOLD}{color}{char}{RESET}"
+        )
+        sys.stdout.flush()
+        time.sleep(
+            0.065 + random.uniform(0, 0.01)
+        )
+
+def run_code():
+    print("PYTHON x AKASH")
+    time.sleep(1)
+
+    messages = [
+        "Welcome to Python!",
+        "Learn Coding Every Day!",
+        "Keep Practicing!"
+    ]
+
+    for line in messages:
+        aesthetic_typing(line, C1)
+        print()
+        time.sleep(1)
+
+if __name__ == "__main__":
+    run_code()</pre>
+
+        <button onclick="copyCode('typingCode')">
+            📋 Copy Python Code
+        </button>
+    </div>
+
+</section>
+
+<footer>
+    <h2>🐍 PYTHONCODE.ORG</h2>
+    <p>Learn • Practice • Build</p>
+    <p>Created By <span>Akash</span></p>
+    <br>
+    <p>© 2026 PYTHONCODE.ORG</p>
+</footer>
+
+<script>
+
+function goTo(id) {
+    document.getElementById(id)
+        .scrollIntoView({behavior: "smooth"});
+}
+
+function copyCode(id) {
+
+    const code = document.getElementById(id).innerText;
+
+    navigator.clipboard.writeText(code)
+        .then(() => {
+            alert("Code Copied Successfully!");
+        })
+        .catch(() => {
+            alert("Please open website using localhost or HTTPS.");
+        });
+
+}
+
+</script>
+
+</body>
+</html>
